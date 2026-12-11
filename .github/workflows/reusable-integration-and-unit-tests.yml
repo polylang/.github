@@ -58,7 +58,7 @@ jobs:
             is-multisite: 0
             allow-failure: true
           - wordpress-version: "nightly"
-            php-version: "8.5"
+            php-version: "8.6"
             is-multisite: 0
             allow-failure: true
 
